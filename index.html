@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>英超各队夏窗转会一览 2026</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --hero-gradient: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+    }
+
+    body {
+      background-color: #f8f9fa;
+    }
+
+    .navbar {
+      backdrop-filter: blur(12px);
+      background-color: rgba(33, 37, 41, 0.95) !important;
+    }
+
+    .hero {
+      background: var(--hero-gradient);
+      color: #fff;
+      padding: 4rem 0 3rem;
+      margin-bottom: 2rem;
+    }
+
+    .hero h1 {
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 0.75rem;
+      padding: 1rem 1.25rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .team-nav .nav-link {
+      color: #495057;
+      font-size: 0.875rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: 2rem;
+      white-space: nowrap;
+    }
+
+    .team-nav .nav-link:hover,
+    .team-nav .nav-link.active {
+      background-color: #0d6efd;
+      color: #fff;
+    }
+
+    .accordion-button:not(.collapsed) {
+      background-color: #e7f1ff;
+      color: #0a58ca;
+      font-weight: 600;
+    }
+
+    .accordion-button:focus {
+      box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+    }
+
+    .transfer-card {
+      border: none;
+      box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+      transition: box-shadow 0.2s ease;
+    }
+
+    .transfer-card:hover {
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+    }
+
+    .transfer-in .card-header {
+      background-color: #d1e7dd;
+      color: #0f5132;
+      border-bottom: 2px solid #198754;
+    }
+
+    .transfer-out .card-header {
+      background-color: #f8d7da;
+      color: #842029;
+      border-bottom: 2px solid #dc3545;
+    }
+
+    .list-group-item {
+      border-left: none;
+      border-right: none;
+    }
+
+    .list-group-item:first-child {
+      border-top: none;
+    }
+
+    .fee-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .footer {
+      background-color: #212529;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    @media (max-width: 767.98px) {
+      .hero {
+        padding: 2.5rem 0 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="bi bi-trophy-fill text-warning me-2"></i>英超夏窗转会
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#teams">各队详情</a></li>
+          <li class="nav-item"><a class="nav-link" href="#summary">数据概览</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <span class="badge bg-light text-primary mb-3">2026 夏季转会窗</span>
+          <h1 class="display-5 mb-3">英超各队夏窗转会一览</h1>
+          <p class="lead mb-0 opacity-75">汇总 20 支英超球队的转入与转出动态，涵盖转会费、租借及自由转会信息。</p>
+        </div>
+        <div class="col-lg-4 mt-4 mt-lg-0">
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="stat-card text-center">
+                <div class="fs-3 fw-bold">20</div>
+                <div class="small opacity-75">参赛球队</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card text-center">
+                <div class="fs-3 fw-bold"><i class="bi bi-arrow-left-right"></i></div>
+                <div class="small opacity-75">转入 / 转出</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Quick Nav -->
+  <section class="container mb-4" id="summary">
+    <div class="card border-0 shadow-sm">
+      <div class="card-body py-3">
+        <div class="d-flex align-items-center mb-2">
+          <i class="bi bi-funnel-fill text-primary me-2"></i>
+          <span class="fw-semibold text-muted small">快速跳转</span>
+        </div>
+        <div class="team-nav overflow-auto">
+          <ul class="nav flex-nowrap gap-1 pb-1" id="teamNav">
+            <li class="nav-item"><a class="nav-link" href="#bournemouth">伯恩茅斯</a></li>
+            <li class="nav-item"><a class="nav-link" href="#arsenal">阿森纳</a></li>
+            <li class="nav-item"><a class="nav-link" href="#aston-villa">维拉</a></li>
+            <li class="nav-item"><a class="nav-link" href="#brentford">布伦特福德</a></li>
+            <li class="nav-item"><a class="nav-link" href="#brighton">布莱顿</a></li>
+            <li class="nav-item"><a class="nav-link" href="#chelsea">切尔西</a></li>
+            <li class="nav-item"><a class="nav-link" href="#coventry">考文垂</a></li>
+            <li class="nav-item"><a class="nav-link" href="#crystal-palace">水晶宫</a></li>
+            <li class="nav-item"><a class="nav-link" href="#everton">埃弗顿</a></li>
+            <li class="nav-item"><a class="nav-link" href="#fulham">富勒姆</a></li>
+            <li class="nav-item"><a class="nav-link" href="#hull">赫尔城</a></li>
+            <li class="nav-item"><a class="nav-link" href="#ipswich">伊普斯维奇</a></li>
+            <li class="nav-item"><a class="nav-link" href="#leeds">利兹联</a></li>
+            <li class="nav-item"><a class="nav-link" href="#liverpool">利物浦</a></li>
+            <li class="nav-item"><a class="nav-link" href="#man-city">曼城</a></li>
+            <li class="nav-item"><a class="nav-link" href="#man-utd">曼联</a></li>
+            <li class="nav-item"><a class="nav-link" href="#newcastle">纽卡</a></li>
+            <li class="nav-item"><a class="nav-link" href="#nottingham">诺丁汉森林</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sunderland">桑德兰</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tottenham">热刺</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teams Accordion -->
+  <section class="container pb-5" id="teams">
+    <div class="accordion" id="transfersAccordion">
+
+      <!-- 伯恩茅斯 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="bournemouth">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBournemouth">
+            <i class="bi bi-shield-fill text-danger me-2"></i>伯恩茅斯 <span class="text-muted ms-2 small fw-normal">AFC Bournemouth</span>
+          </button>
+        </h2>
+        <div id="collapseBournemouth" class="accordion-collapse collapse show" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>阿尔瓦罗·罗德里格斯 <small class="text-muted">（埃尔切）</small></span>
+                      <span class="badge bg-success fee-badge">2150万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">亚历克斯·希门尼斯 → 佛罗伦萨 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item">亚历山大·保尔森 → 马瑟韦尔 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item">欧文·贝文 → 邓迪 <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>路易斯·西尼斯特拉 → 克鲁塞罗</span>
+                      <span class="badge bg-danger fee-badge">320万£</span>
+                    </li>
+                    <li class="list-group-item">马科斯·塞内西 → 热刺 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 阿森纳 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="arsenal">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseArsenal">
+            <i class="bi bi-shield-fill text-danger me-2"></i>阿森纳 <span class="text-muted ms-2 small fw-normal">Arsenal</span>
+          </button>
+        </h2>
+        <div id="collapseArsenal" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>赫里斯托斯·佐利斯 <small class="text-muted">（布鲁日）</small></span>
+                      <span class="badge bg-success fee-badge">3440万£</span>
+                    </li>
+                    <li class="list-group-item">伊兰·梅斯利耶 <small class="text-muted">（利兹联）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>皮耶罗·因卡皮耶 <small class="text-muted">（勒沃库森）</small></span>
+                      <span class="badge bg-success fee-badge">3440万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>莱昂德罗·特罗萨德 → 贝西克塔斯</span>
+                      <span class="badge bg-danger fee-badge">1550万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>卡尔·海因 → 云达不莱梅</span>
+                      <span class="badge bg-danger fee-badge">260万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 阿斯顿维拉 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="aston-villa">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseVilla">
+            <i class="bi bi-shield-fill text-primary me-2"></i>阿斯顿维拉 <span class="text-muted ms-2 small fw-normal">Aston Villa</span>
+          </button>
+        </h2>
+        <div id="collapseVilla" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">亚历杭德罗·加纳乔 <span class="badge bg-secondary fee-badge">租借（切尔西）</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>若昂·戈麦斯 <small class="text-muted">（狼队）</small></span>
+                      <span class="badge bg-success fee-badge">3440万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>约翰·曼赞比 <small class="text-muted">（弗赖堡）</small></span>
+                      <span class="badge bg-success fee-badge">5160万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>摩根·罗杰斯 → 切尔西</span>
+                      <span class="badge bg-danger fee-badge">1.187亿£</span>
+                    </li>
+                    <li class="list-group-item">安德烈斯·加西亚 → 赫塔菲 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item">奥利维耶·齐赫 → 吉马良斯 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>刘易斯·多宾 → 南安普顿</span>
+                      <span class="badge bg-danger fee-badge">900万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>尤里·蒂勒曼斯 → 曼联</span>
+                      <span class="badge bg-danger fee-badge">3530万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>恩佐·巴雷内切亚 → 本菲卡</span>
+                      <span class="badge bg-danger fee-badge">1030万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 布伦特福德 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="brentford">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBrentford">
+            <i class="bi bi-shield-fill text-warning me-2"></i>布伦特福德 <span class="text-muted ms-2 small fw-normal">Brentford</span>
+          </button>
+        </h2>
+        <div id="collapseBrentford" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">卡勒姆·威尔逊 <small class="text-muted">（西汉姆）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>杰登·安东尼 <small class="text-muted">（伯恩利）</small></span>
+                      <span class="badge bg-success fee-badge">1510万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">瑞安·特雷维特 → 维冈 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">罗梅尔·多诺万 → 谢菲联 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>奥戈丘库·奥涅卡 → 考文垂</span>
+                      <span class="badge bg-danger fee-badge">600万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 布莱顿 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="brighton">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBrighton">
+            <i class="bi bi-shield-fill text-primary me-2"></i>布莱顿 <span class="text-muted ms-2 small fw-normal">Brighton</span>
+          </button>
+        </h2>
+        <div id="collapseBrighton" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>卢卡·武什科维奇 <small class="text-muted">（热刺）</small></span>
+                      <span class="badge bg-success fee-badge">4640万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>米夏埃尔·斯沃博达 <small class="text-muted">（威尼斯）</small></span>
+                      <span class="badge bg-success fee-badge">430万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>罗德里戈·雷戈 <small class="text-muted">（本菲卡B队）</small></span>
+                      <span class="badge bg-success fee-badge">300万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>帕斯卡尔·斯特鲁伊克 <small class="text-muted">（利兹联）</small></span>
+                      <span class="badge bg-success fee-badge">2000万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>科斯蒂尼亚 <small class="text-muted">（奥林匹亚科斯）</small></span>
+                      <span class="badge bg-success fee-badge">1090万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>扎多克·约翰纳 <small class="text-muted">（AIK）</small></span>
+                      <span class="badge bg-success fee-badge">2410万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">詹姆斯·比德尔 → 伯明翰 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>迭戈·科波拉 → 巴黎FC</span>
+                      <span class="badge bg-danger fee-badge">1510万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>扬·保罗·范赫克 → 热刺</span>
+                      <span class="badge bg-danger fee-badge">5160万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>杰里米·萨米恩托 → 米德尔斯堡</span>
+                      <span class="badge bg-danger fee-badge">320万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 切尔西 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="chelsea">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseChelsea">
+            <i class="bi bi-shield-fill text-primary me-2"></i>切尔西 <span class="text-muted ms-2 small fw-normal">Chelsea</span>
+          </button>
+        </h2>
+        <div id="collapseChelsea" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>摩根·罗杰斯 <small class="text-muted">（维拉）</small></span>
+                      <span class="badge bg-success fee-badge">1.187亿£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>达斯坦·萨特帕耶夫 <small class="text-muted">（凯拉特）</small></span>
+                      <span class="badge bg-success fee-badge">210万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>马尔科·帕莱斯特拉 <small class="text-muted">（亚特兰大）</small></span>
+                      <span class="badge bg-success fee-badge">4900万£</span>
+                    </li>
+                    <li class="list-group-item">埃马纽埃尔·埃梅加 <small class="text-muted">（斯特拉斯堡）</small> <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>吉奥瓦尼·昆达 <small class="text-muted">（葡萄牙体育）</small></span>
+                      <span class="badge bg-success fee-badge">4370万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">亚历杭德罗·加纳乔 → 维拉 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>安德烈·桑托斯 → 曼联</span>
+                      <span class="badge bg-danger fee-badge">4840万£</span>
+                    </li>
+                    <li class="list-group-item">杰西·德里 → 葡萄牙体育 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>泰里克·乔治 → 埃弗顿</span>
+                      <span class="badge bg-danger fee-badge">1810万£</span>
+                    </li>
+                    <li class="list-group-item">吉米·陶里艾宁 → 霍森斯 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>马克·库库雷利亚 → 皇家马德里</span>
+                      <span class="badge bg-danger fee-badge">4730万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 考文垂 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="coventry">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCoventry">
+            <i class="bi bi-shield-fill text-info me-2"></i>考文垂 <span class="text-muted ms-2 small fw-normal">Coventry City</span>
+          </button>
+        </h2>
+        <div id="collapseCoventry" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>奥雷勒·阿门达 <small class="text-muted">（法兰克福）</small></span>
+                      <span class="badge bg-success fee-badge">1550万£</span>
+                    </li>
+                    <li class="list-group-item">卢姆·查乌纳 <small class="text-muted">（伯恩利）</small> <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>奥戈丘库·奥涅卡 <small class="text-muted">（布伦特福德）</small></span>
+                      <span class="badge bg-success fee-badge">600万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">卡勒姆·佩里 → 剑桥联 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item">布拉德利·柯林斯 → 布里斯托尔城 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 水晶宫 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="crystal-palace">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePalace">
+            <i class="bi bi-shield-fill text-primary me-2"></i>水晶宫 <span class="text-muted ms-2 small fw-normal">Crystal Palace</span>
+          </button>
+        </h2>
+        <div id="collapsePalace" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">奥斯卡·明格萨 <small class="text-muted">（塞尔塔）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">欧文·古德曼 → 邓迪 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item">杰克逊·伊斯基耶多 → 克劳利镇 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 埃弗顿 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="everton">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEverton">
+            <i class="bi bi-shield-fill text-primary me-2"></i>埃弗顿 <span class="text-muted ms-2 small fw-normal">Everton</span>
+          </button>
+        </h2>
+        <div id="collapseEverton" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>泰里克·乔治 <small class="text-muted">（切尔西）</small></span>
+                      <span class="badge bg-success fee-badge">1810万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>海登·哈克尼 <small class="text-muted">（米德尔斯堡）</small></span>
+                      <span class="badge bg-success fee-badge">1660万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">艾萨克·希思 → 剑桥联 <span class="badge bg-secondary fee-badge">未公开</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 富勒姆 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="fulham">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFulham">
+            <i class="bi bi-shield-fill text-secondary me-2"></i>富勒姆 <span class="text-muted ms-2 small fw-normal">Fulham</span>
+          </button>
+        </h2>
+        <div id="collapseFulham" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>约纳·库西-阿萨雷 <small class="text-muted">（拜仁）</small></span>
+                      <span class="badge bg-success fee-badge">520万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>伊萨·迪奥普 → 伊普斯维奇</span>
+                      <span class="badge bg-danger fee-badge">860万£</span>
+                    </li>
+                    <li class="list-group-item">哈里·威尔逊 → 利兹联 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">劳尔·希门尼斯 → 狼队 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 赫尔城 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="hull">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHull">
+            <i class="bi bi-shield-fill text-warning me-2"></i>赫尔城 <span class="text-muted ms-2 small fw-normal">Hull City</span>
+          </button>
+        </h2>
+        <div id="collapseHull" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">守田英正 <small class="text-muted">（葡萄牙体育）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">马特·塔吉特 <small class="text-muted">（纽卡）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">奥斯卡·桑布拉诺 <small class="text-muted">（马里博尔）</small> <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>杰克·巴特兰 <small class="text-muted">（流浪者）</small></span>
+                      <span class="badge bg-success fee-badge">300万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>凯尔·约瑟夫 → 米德尔斯堡</span>
+                      <span class="badge bg-danger fee-badge">400万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>凯西·帕尔默 → 卢顿</span>
+                      <span class="badge bg-danger fee-badge">50万£</span>
+                    </li>
+                    <li class="list-group-item">阿金·法梅沃 → 博尔顿 <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>伊沃尔·潘杜尔 → 流浪者</span>
+                      <span class="badge bg-danger fee-badge">600万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>艾登·谢胡 → 帕纳辛奈科斯</span>
+                      <span class="badge bg-danger fee-badge">90万£</span>
+                    </li>
+                    <li class="list-group-item">哈里·沃恩 → 波希米亚人 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">刘易斯·库马斯 → 利物浦U21 <span class="badge bg-secondary fee-badge">租借结束</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 伊普斯维奇 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="ipswich">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseIpswich">
+            <i class="bi bi-shield-fill text-primary me-2"></i>伊普斯维奇 <span class="text-muted ms-2 small fw-normal">Ipswich Town</span>
+          </button>
+        </h2>
+        <div id="collapseIpswich" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>前田大然 <small class="text-muted">（凯尔特人）</small></span>
+                      <span class="badge bg-success fee-badge">810万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>伊萨·迪奥普 <small class="text-muted">（富勒姆）</small></span>
+                      <span class="badge bg-success fee-badge">860万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>凯恩·范奥弗伦 <small class="text-muted">（福伦丹）</small></span>
+                      <span class="badge bg-success fee-badge">340万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>阿卜杜勒·法塔武 <small class="text-muted">（莱斯特城）</small></span>
+                      <span class="badge bg-success fee-badge">2020万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>埃默松 <small class="text-muted">（图卢兹）</small></span>
+                      <span class="badge bg-success fee-badge">2410万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>塞德里克·基普雷 <small class="text-muted">（兰斯）</small></span>
+                      <span class="badge bg-success fee-badge">390万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>楚巴·阿克蓬 <small class="text-muted">（阿贾克斯）</small></span>
+                      <span class="badge bg-success fee-badge">800万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">康纳·汤森 → 西布朗 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">康纳·查普林 → 莱斯特城 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>埃尔坎·巴戈特 → 米尔沃尔</span>
+                      <span class="badge bg-danger fee-badge">100万£</span>
+                    </li>
+                    <li class="list-group-item">基兰·斯利克 → 巴恩斯利 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>阿里亚内特·穆里奇 → 萨索洛</span>
+                      <span class="badge bg-danger fee-badge">600万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 利兹联 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="leeds">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLeeds">
+            <i class="bi bi-shield-fill text-warning me-2"></i>利兹联 <span class="text-muted ms-2 small fw-normal">Leeds United</span>
+          </button>
+        </h2>
+        <div id="collapseLeeds" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>塔里克·穆哈雷莫维奇 <small class="text-muted">（萨索洛）</small></span>
+                      <span class="badge bg-success fee-badge">3180万£</span>
+                    </li>
+                    <li class="list-group-item">哈里·威尔逊 <small class="text-muted">（富勒姆）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>杰克·哈里森 → 新英格兰革命</span>
+                      <span class="badge bg-danger fee-badge">90万£</span>
+                    </li>
+                    <li class="list-group-item">马克西米利安·沃伯 → 沙尔克04 <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item">卡尔·达洛 → 曼联 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">伊兰·梅斯利耶 → 阿森纳 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>帕斯卡尔·斯特鲁伊克 → 布莱顿</span>
+                      <span class="badge bg-danger fee-badge">2000万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 利物浦 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="liverpool">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseLiverpool">
+            <i class="bi bi-shield-fill text-danger me-2"></i>利物浦 <span class="text-muted ms-2 small fw-normal">Liverpool</span>
+          </button>
+        </h2>
+        <div id="collapseLiverpool" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">伊费亚尼-阿瑟·恩杜克韦 <small class="text-muted">（维也纳快速）</small> <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>维克托·穆尼奥斯 <small class="text-muted">（奥萨苏纳）</small></span>
+                      <span class="badge bg-success fee-badge">3440万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">阿尔明·佩奇 → 哈特贝格 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item">易卜拉希马·科纳特 → 皇家马德里 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">安迪·罗伯逊 → 热刺 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 曼城 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="man-city">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseManCity">
+            <i class="bi bi-shield-fill text-info me-2"></i>曼城 <span class="text-muted ms-2 small fw-normal">Manchester City</span>
+          </button>
+        </h2>
+        <div id="collapseManCity" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>杰里米·蒙加 <small class="text-muted">（莱斯特城）</small></span>
+                      <span class="badge bg-success fee-badge">1010万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>皮尔斯·查尔斯 <small class="text-muted">（谢周三）</small></span>
+                      <span class="badge bg-success fee-badge">300万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>埃利奥特·安德森 <small class="text-muted">（诺丁汉森林）</small></span>
+                      <span class="badge bg-success fee-badge">1.161亿£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">斯韦雷·尼潘 → 洛默尔 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item">皮尔斯·查尔斯 → 女王公园巡游者 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>曼努埃尔·阿坎吉 → 国际米兰</span>
+                      <span class="badge bg-danger fee-badge">1290万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>内森·阿克 → 费内巴切</span>
+                      <span class="badge bg-danger fee-badge">700万£</span>
+                    </li>
+                    <li class="list-group-item">马蒂斯·德图尔贝 → 摩纳哥 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item">贝尔纳多·席尔瓦 → 皇家马德里 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 曼联 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="man-utd">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseManUtd">
+            <i class="bi bi-shield-fill text-danger me-2"></i>曼联 <span class="text-muted ms-2 small fw-normal">Manchester United</span>
+          </button>
+        </h2>
+        <div id="collapseManUtd" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>尤里·蒂勒曼斯 <small class="text-muted">（维拉）</small></span>
+                      <span class="badge bg-success fee-badge">3530万£</span>
+                    </li>
+                    <li class="list-group-item">卡尔·达洛 <small class="text-muted">（利兹联）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>安德烈·桑托斯 <small class="text-muted">（切尔西）</small></span>
+                      <span class="badge bg-success fee-badge">4840万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item text-muted small">暂无转出记录</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 纽卡斯尔 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="newcastle">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNewcastle">
+            <i class="bi bi-shield-fill text-dark me-2"></i>纽卡斯尔联 <span class="text-muted ms-2 small fw-normal">Newcastle United</span>
+          </button>
+        </h2>
+        <div id="collapseNewcastle" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>阿拉吉·班巴 <small class="text-muted">（摩纳哥）</small></span>
+                      <span class="badge bg-success fee-badge">3050万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>肖恩·斯特尔 <small class="text-muted">（阿贾克斯）</small></span>
+                      <span class="badge bg-success fee-badge">2020万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>巴祖马纳·图雷 <small class="text-muted">（霍芬海姆）</small></span>
+                      <span class="badge bg-success fee-badge">4300万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>埃文·若昂 <small class="text-muted">（兰斯）</small></span>
+                      <span class="badge bg-success fee-badge">1850万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">马特·塔吉特 → 赫尔城 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">哈里森·阿什比 → 卢顿 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>桑德罗·托纳利 → 热刺</span>
+                      <span class="badge bg-danger fee-badge">9290万£</span>
+                    </li>
+                    <li class="list-group-item">基兰·特里皮尔 → 狼队 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>安东尼·戈登 → 巴塞罗那</span>
+                      <span class="badge bg-danger fee-badge">6880万£</span>
+                    </li>
+                    <li class="list-group-item">特拉维斯·赫内斯 → 格罗宁根 <span class="badge bg-secondary fee-badge">未公开</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 诺丁汉森林 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="nottingham">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseForest">
+            <i class="bi bi-shield-fill text-success me-2"></i>诺丁汉森林 <span class="text-muted ms-2 small fw-normal">Nottingham Forest</span>
+          </button>
+        </h2>
+        <div id="collapseForest" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">哈弗·施拉格 <small class="text-muted">（RB莱比锡）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">安格斯·冈恩 → 圣何塞地震 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">本·哈蒙德 → 波士顿联 <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>埃利奥特·安德森 → 曼城</span>
+                      <span class="badge bg-danger fee-badge">1.161亿£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>戴维·卡尔莫 → 奥林匹亚科斯</span>
+                      <span class="badge bg-danger fee-badge">770万£</span>
+                    </li>
+                    <li class="list-group-item">贾斯廷·汉克斯 → 索利赫尔摩尔斯 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 桑德兰 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="sunderland">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSunderland">
+            <i class="bi bi-shield-fill text-danger me-2"></i>桑德兰 <span class="text-muted ms-2 small fw-normal">Sunderland</span>
+          </button>
+        </h2>
+        <div id="collapseSunderland" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">托马斯·默尼耶 <small class="text-muted">（里尔）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item">蒂莫西·彭贝莱 → 勒阿弗尔 <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>埃利泽·马延达 → 雷恩</span>
+                      <span class="badge bg-danger fee-badge">1890万£</span>
+                    </li>
+                    <li class="list-group-item">丹尼尔·尼尔 → 流浪者 <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">扎克·约翰逊 → 约克城 <span class="badge bg-secondary fee-badge">未公开</span></li>
+                    <li class="list-group-item">米兰·阿列克西奇 → 贝尔格莱德游击 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item">哈里森·琼斯 → 彼得堡联 <span class="badge bg-secondary fee-badge">未公开</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 热刺 -->
+      <div class="accordion-item shadow-sm mb-3 border-0 rounded overflow-hidden" id="tottenham">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTottenham">
+            <i class="bi bi-shield-fill text-primary me-2"></i>托特纳姆热刺 <span class="text-muted ms-2 small fw-normal">Tottenham Hotspur</span>
+          </button>
+        </h2>
+        <div id="collapseTottenham" class="accordion-collapse collapse" data-bs-parent="#transfersAccordion">
+          <div class="accordion-body bg-white">
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-in h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-in-down me-2"></i>转入</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>桑德罗·托纳利 <small class="text-muted">（纽卡）</small></span>
+                      <span class="badge bg-success fee-badge">9290万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>马特乌斯·费尔南德斯 <small class="text-muted">（西汉姆）</small></span>
+                      <span class="badge bg-success fee-badge">8510万£</span>
+                    </li>
+                    <li class="list-group-item">马丁·杜布拉夫卡 <small class="text-muted">（伯恩利）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>扬·保罗·范赫克 <small class="text-muted">（布莱顿）</small></span>
+                      <span class="badge bg-success fee-badge">5160万£</span>
+                    </li>
+                    <li class="list-group-item">马科斯·塞内西 <small class="text-muted">（伯恩茅斯）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                    <li class="list-group-item">安迪·罗伯逊 <small class="text-muted">（利物浦）</small> <span class="badge bg-info text-dark fee-badge">自由转会</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card transfer-card transfer-out h-100">
+                  <div class="card-header"><i class="bi bi-box-arrow-up me-2"></i>转出</div>
+                  <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>威尔·兰克希尔 → 米德尔斯堡</span>
+                      <span class="badge bg-danger fee-badge">1010万£</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>卢卡·武什科维奇 → 布莱顿</span>
+                      <span class="badge bg-danger fee-badge">4640万£</span>
+                    </li>
+                    <li class="list-group-item">拉杜·德拉古辛 → 佛罗伦萨 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>阿尔菲·迪瓦恩 → 普雷斯顿</span>
+                      <span class="badge bg-danger fee-badge">610万£</span>
+                    </li>
+                    <li class="list-group-item">卢卡·冈特 → 博勒姆伍德 <span class="badge bg-secondary fee-badge">租借</span></li>
+                    <li class="list-group-item d-flex justify-content-between align-items-start">
+                      <span>阿莱霍·贝利斯 → 巴伊亚</span>
+                      <span class="badge bg-danger fee-badge">770万£</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer py-4 mt-auto">
+    <div class="container text-center">
+      <p class="mb-1"><i class="bi bi-info-circle me-1"></i>数据来源：2026 英超夏季转会窗</p>
+      <p class="mb-0 small">Built with Bootstrap 5.3</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // 点击快速导航时展开对应手风琴并滚动
+    document.querySelectorAll('#teamNav .nav-link').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const targetId = link.getAttribute('href').slice(1);
+        const accordionItem = document.getElementById(targetId);
+        const collapseEl = accordionItem.querySelector('.accordion-collapse');
+        const bsCollapse = bootstrap.Collapse.getOrCreateInstance(collapseEl, { toggle: false });
+        bsCollapse.show();
+        accordionItem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        document.querySelectorAll('#teamNav .nav-link').forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
